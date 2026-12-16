@@ -1,0 +1,36 @@
+
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ComplaintExtractionV1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "component",
+    "failure_mode",
+    "severity",
+    "crash_reported",
+    "injury_reported",
+    "evidence_quote"
+  ],
+  "properties": {
+    "component": {
+      "type": ["string", "null"]
+    },
+    "failure_mode": {
+      "type": ["string", "null"]
+    },
+    "severity": {
+      "type": "string",
+      "enum": ["LOW", "MODERATE", "HIGH", "CRITICAL", "UNKNOWN"]
+    },
+    "crash_reported": {
+      "type": ["boolean", "null"]
+    },
+    "injury_reported": {
+      "type": ["boolean", "null"]
+    },
+    "evidence_quote": {
+      "type": ["string", "null"]
+    }
+  }
+}
